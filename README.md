@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @LeeZhiHeng
 - 👀 I’m interested in coding.
-- 🌱 I’m currently pursuing Diploma in General IT at Tunku Abdil Rahman University of Management and Technology
+- 🌱 I’m currently pursuing Degree in AI for Cloud Computing at TUS
 - 📫 zhihenglee321@gmail.com
 
 <!---
